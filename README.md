@@ -1,82 +1,78 @@
-﻿<h1 align="center">Hi 👋, I'm Konika Thakur</h1>
+<h1 align="center">Konika Thakur | AI &amp; Data Engineering</h1>
 
-<p align="center">
-🤖 <b>AI &amp; Data Engineer</b> &nbsp;|&nbsp; 🔎 Competitive &amp; Market Intelligence &nbsp;|&nbsp; ⚙️ Automation &nbsp;|&nbsp; 🚀 LLM Applications
-</p>
-
-<p align="center"><i>I build data pipelines, scrapers and LLM-powered reporting systems that turn messy data into decisions people can act on.</i></p>
+<p align="center"><b>AI &amp; Data Engineer</b><br/>
+Building LLM-powered reporting systems, high-volume data pipelines and resilient scraping and automation workflows.</p>
 
 ---
 
-<h3 align="center">🧭 What I Do</h3>
+## 🧭 Technical Competency Matrix
 
-- 🧠 **LLM &amp; RAG applications**: retrieval pipelines, multi-agent workflows and evaluation harnesses
-- 📊 **Competitive intelligence**: automated research, scoring and executive-ready reports for enterprise technology, semiconductor and financial-services teams
-- 🧹 **Data cleaning at scale**: entity matching, enrichment and QA across six-figure account lists and official company registries
-- 🌐 **Scraping &amp; automation**: resilient browser-driven and API-driven collection pipelines
-- 🚢 **Shipping**: reports and apps deployed on Vercel, with code kept in private, well-structured repositories
+### Core Engineering &amp; Backend
 
----
+- **Languages:** Python (Advanced), TypeScript, JavaScript, SQL, PowerShell, HTML/CSS
+- **Frameworks &amp; Backends:** FastAPI, Streamlit, Next.js, React, Node.js, Tailwind CSS
+- **Data &amp; Storage:** PostgreSQL, SQLite, Pandas, Excel/openpyxl, vector search
+- **Deployment &amp; Tooling:** Vercel, Railway, Git, GitHub, Claude Code
 
-<h3 align="center">💻 Tech Stack &amp; Tools</h3>
+### Artificial Intelligence &amp; LLM Engineering
 
-<div align="center">
+- **Generative AI:** Claude API, local LLMs with Ollama, prompt engineering, tool use and confirmation flows
+- **RAG:** retrieval pipelines, fuzzy matching, 3-layer RAG (config, retrieval, vector search), retrieval quality evaluation
+- **Agents:** multi-agent systems for report generation, bug triage and reproduction, and submission evaluation
+- **Evaluation &amp; QA:** automated QA harnesses, review loops, reviewed and deployed outputs
 
-<h4>AI &amp; LLM Engineering</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-6E40C9?style=for-the-badge&logo=robotframework&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
+### Data Intelligence &amp; Web Engineering
 
-<h4>Data Engineering &amp; Intelligence</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel%20%2F%20openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Cleaning-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity%20Matching-0A66C2?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
+- **Pipeline Engineering:** large-scale cleaning (100k+ records), entity matching, enrichment, validation, dataset standardisation
+- **Web Intelligence &amp; Scraping:** Selenium, Playwright, Crawl4AI, Bright Data, Chrome CDP, async crawlers, YouTube/social data collection
+- **Company Data Ecosystems:** verifying and enriching company lists against official business registries across 10 APAC countries; influencer (KOL) validation with Perplexity enrichment
+- **Competitive Intelligence:** automated research, scoring and executive-ready dashboards and reports for enterprise technology, semiconductor and financial-services teams
 
-<h4>Web Scraping &amp; Automation</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
-<img src="https://img.shields.io/badge/Crawl4AI-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Bright%20Data-3D7FFC?style=for-the-badge&logo=brightdata&logoColor=white" />
-<img src="https://img.shields.io/badge/Chrome%20CDP-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-</p>
+### Automation
 
-<h4>Backend &amp; Web</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-</p>
-
-<h4>Deployment &amp; Tooling</h4>
-<p align="center">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-</div>
+- **Workflow Automation:** job-search and email automation, browser-driven and API-driven collection pipelines, scheduled monitoring scripts
 
 ---
 
-<h3 align="center">📌 Selected Public Projects</h3>
+## 💻 Tech Stack
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Crawl4AI-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Bright%20Data-3D7FFC?style=flat-square&logo=brightdata&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+</p>
+
+---
+
+## 📌 Selected Public Projects
 
 | Project | What it does |
 |---|---|
@@ -91,11 +87,19 @@
 
 ---
 
-<h3 align="center">🌱 Currently</h3>
+## 📊 Analytics &amp; Insights
 
-- Building multi-agent report pipelines with automated review and deployment
-- Improving RAG quality, evaluation and data-cleaning accuracy
+<p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Konika-Thakur&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Konika-Thakur&layout=compact&hide_border=true" />
+</p>
+<p>
+<img src="https://streak-stats.demolab.com/?user=Konika-Thakur&hide_border=true" />
+</p>
 
 ---
 
-<p align="center"><i>“Make it work, make it right, make it fast.”</i> — Kent Beck</p>
+## 🌱 Currently
+
+- Building multi-agent report pipelines with automated review and deployment
+- Improving RAG quality, evaluation and data-cleaning accuracy
