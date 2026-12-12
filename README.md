@@ -24,52 +24,52 @@
 
 <h4>AI &amp; LLM Engineering</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Python-=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude%20API-=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-=for-the-badge&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/Multi--Agent%20Systems-=for-the-badge&logo=robotframework&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Multi--Agent%20Systems-6E40C9?style=for-the-badge&logo=robotframework&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
 <h4>Data Engineering &amp; Intelligence</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Pandas-=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel%20%2F%20openpyxl-=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Cleaning-=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity%20Matching-=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel%20%2F%20openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Data%20Cleaning-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Entity%20Matching-0A66C2?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
 <h4>Web Scraping &amp; Automation</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Selenium-=for-the-badge&logo=selenium&logoColor=white" />
-<img src="https://img.shields.io/badge/Playwright-=for-the-badge&logo=playwright&logoColor=white" />
-<img src="https://img.shields.io/badge/Crawl4AI-=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Bright%20Data-=for-the-badge&logo=brightdata&logoColor=white" />
-<img src="https://img.shields.io/badge/Chrome%20CDP-=for-the-badge&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerShell-=for-the-badge&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Crawl4AI-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Bright%20Data-3D7FFC?style=for-the-badge&logo=brightdata&logoColor=white" />
+<img src="https://img.shields.io/badge/Chrome%20CDP-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
 </p>
 
 <h4>Backend &amp; Web</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/FastAPI-=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-=for-the-badge&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 </p>
 
 <h4>Deployment &amp; Tooling</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Vercel-=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Railway-=for-the-badge&logo=railway&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude%20Code-=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 </p>
 
 </div>
