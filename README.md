@@ -20,6 +20,8 @@ These run in your browser. There is nothing to install and no sign-up.
 
 ## Code to read
 
+- [bug-hunter-agent](https://github.com/Konika-Thakur/bug-hunter-agent): seven agents that read a bug report, reproduce the bug and review a fix
+- [document-qa-rag](https://github.com/Konika-Thakur/document-qa-rag): document questions answered in the browser, with no API key
 - [ai-support-agent](https://github.com/Konika-Thakur/ai-support-agent): a support agent where access control and fees live in code, and a person confirms every action
 - [product-feature-rag](https://github.com/Konika-Thakur/product-feature-rag): retrieval that fixes typos before it searches
 - [llm-web-crawler](https://github.com/Konika-Thakur/llm-web-crawler): web pages to structured records
